@@ -38,3 +38,8 @@ test('mobile navigation has a viewport-bounded scrollable link list', () => {
   const css = read('src/index.css').toString('utf8')
   assert.match(css, /\.nav__links\{visibility:hidden;pointer-events:none;max-height:calc\(100vh - 64px\);max-height:calc\(100dvh - 64px\);overflow-y:auto;overscroll-behavior:contain\}/)
 })
+
+test('keyboard focus immediately reveals animated content', () => {
+  const css = read('src/index.css').toString('utf8')
+  assert.match(css, /\.reveal:focus-within\{opacity:1;transform:none;transition:none\}/)
+})
