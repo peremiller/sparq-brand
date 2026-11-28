@@ -17,3 +17,5 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offs
   .section{padding-left:18px;padding-right:18px}
 }
 @media (prefers-reduced-motion:reduce){.skip-link,.nav__links,.btn{transition:none}}
+/* Keep focused controls visible even before intersection reveal. */
+.reveal:focus-within{opacity:1;transform:none;transition:none}
